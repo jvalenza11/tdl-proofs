@@ -1,7 +1,27 @@
 {
   "game_date": "2026-11-29",
-  "generated_utc": "2026-11-29T14:11:45Z",
-  "num_picks": 0,
-  "picks": [],
+  "generated_utc": "2026-11-29T15:11:09Z",
+  "num_picks": 1,
+  "picks": [
+    {
+      "actual_line": 9.5,
+      "away_team": "NO",
+      "bankroll_before": null,
+      "decimal_odds": 1.952,
+      "edge": 0.016405,
+      "game_date": "2026-11-29",
+      "home_team": "CIN",
+      "implied_prob": 0.512295,
+      "market": "spread",
+      "model_prob": 0.5287,
+      "notes": "FD",
+      "pick_desc": "NO +9.5",
+      "result": null,
+      "side": "away",
+      "sport": "nfl",
+      "stake": 35.0,
+      "taken_at": "2026-11-29T15:05:16.914236"
+    }
+  ],
   "system": "TDL Curated Picks"
 }
