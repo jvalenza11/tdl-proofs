@@ -1,7 +1,7 @@
 {
   "game_date": "2026-11-29",
-  "generated_utc": "2026-11-29T15:11:09Z",
-  "num_picks": 1,
+  "generated_utc": "2026-11-29T16:12:50Z",
+  "num_picks": 3,
   "picks": [
     {
       "actual_line": 9.5,
@@ -21,6 +21,44 @@
       "sport": "nfl",
       "stake": 35.0,
       "taken_at": "2026-11-29T15:05:16.914236"
+    },
+    {
+      "actual_line": 6.5,
+      "away_team": "NYJ",
+      "bankroll_before": null,
+      "decimal_odds": 1.88,
+      "edge": 0.009185,
+      "game_date": "2026-11-29",
+      "home_team": "MIA",
+      "implied_prob": 0.531915,
+      "market": "spread",
+      "model_prob": 0.5411,
+      "notes": "365",
+      "pick_desc": "MIA +5.5",
+      "result": null,
+      "side": "home",
+      "sport": "nfl",
+      "stake": 35.0,
+      "taken_at": "2026-11-29T15:25:28.068252"
+    },
+    {
+      "actual_line": -4.5,
+      "away_team": "NYG",
+      "bankroll_before": null,
+      "decimal_odds": 1.87,
+      "edge": -0.091659,
+      "game_date": "2026-11-29",
+      "home_team": "IND",
+      "implied_prob": 0.534759,
+      "market": "spread",
+      "model_prob": 0.4431,
+      "notes": "FD",
+      "pick_desc": "NYG -4.5",
+      "result": null,
+      "side": "away",
+      "sport": "nfl",
+      "stake": 35.0,
+      "taken_at": "2026-11-29T15:26:57.770880"
     }
   ],
   "system": "TDL Curated Picks"
