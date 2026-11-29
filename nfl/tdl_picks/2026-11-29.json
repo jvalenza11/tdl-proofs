@@ -1,7 +1,7 @@
 {
   "game_date": "2026-11-29",
-  "generated_utc": "2026-11-29T21:10:58Z",
-  "num_picks": 3,
+  "generated_utc": "2026-11-29T22:11:44Z",
+  "num_picks": 4,
   "picks": [
     {
       "actual_line": 9.5,
@@ -59,6 +59,25 @@
       "sport": "nfl",
       "stake": 35.0,
       "taken_at": "2026-11-29T15:26:57.770880"
+    },
+    {
+      "actual_line": -1.5,
+      "away_team": "SEA",
+      "bankroll_before": null,
+      "decimal_odds": 1.96,
+      "edge": -0.080104,
+      "game_date": "2026-11-29",
+      "home_team": "SF",
+      "implied_prob": 0.510204,
+      "market": "spread",
+      "model_prob": 0.4301,
+      "notes": "DK",
+      "pick_desc": "SEA -1.5",
+      "result": null,
+      "side": "away",
+      "sport": "nfl",
+      "stake": 35.0,
+      "taken_at": "2026-11-29T21:15:10.609253"
     }
   ],
   "system": "TDL Curated Picks"
