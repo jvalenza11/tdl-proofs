@@ -1,0 +1,28 @@
+{
+  "game_date": "2026-12-13",
+  "generated_utc": "2026-12-14T01:14:50Z",
+  "num_picks": 1,
+  "picks": [
+    {
+      "actual_line": 2.5,
+      "away_team": "BUF",
+      "decimal_odds": 1.952,
+      "edge": 0.004305,
+      "game_date": "2026-12-13",
+      "home_team": "GB",
+      "implied_prob": 0.512295,
+      "market": "spread",
+      "model_prob": 0.5166,
+      "notes": "365",
+      "pick_desc": "GB +2.5",
+      "pick_id": 486,
+      "side": "home",
+      "sport": "nfl",
+      "stake": 35.0,
+      "taken_at": "2026-12-14T01:12:31.167966"
+    }
+  ],
+  "sport": "nfl",
+  "supplemental": true,
+  "system": "TDL Curated Picks"
+}
