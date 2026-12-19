@@ -1,7 +1,27 @@
 {
   "game_date": "2026-12-19",
-  "generated_utc": "2026-12-19T20:10:21Z",
-  "num_picks": 0,
-  "picks": [],
+  "generated_utc": "2026-12-19T21:09:24Z",
+  "num_picks": 1,
+  "picks": [
+    {
+      "actual_line": -3.0,
+      "away_team": "CHI",
+      "bankroll_before": null,
+      "decimal_odds": 1.84,
+      "edge": -0.029278,
+      "game_date": "2026-12-19",
+      "home_team": "BUF",
+      "implied_prob": 0.543478,
+      "market": "spread",
+      "model_prob": 0.5142,
+      "notes": "DK",
+      "pick_desc": "BUF -3",
+      "result": null,
+      "side": "home",
+      "sport": "nfl",
+      "stake": 35.0,
+      "taken_at": "2026-12-19T20:27:26.679203"
+    }
+  ],
   "system": "TDL Curated Picks"
 }
