@@ -1,7 +1,27 @@
 {
   "game_date": "2026-12-25",
-  "generated_utc": "2026-12-25T17:10:14Z",
-  "num_picks": 0,
-  "picks": [],
+  "generated_utc": "2026-12-25T18:13:33Z",
+  "num_picks": 1,
+  "picks": [
+    {
+      "actual_line": 3.5,
+      "away_team": "GB",
+      "bankroll_before": null,
+      "decimal_odds": 1.86,
+      "edge": -0.016934,
+      "game_date": "2026-12-25",
+      "home_team": "CHI",
+      "implied_prob": 0.537634,
+      "market": "spread",
+      "model_prob": 0.5207,
+      "notes": "DK",
+      "pick_desc": "GB +3.5",
+      "result": null,
+      "side": "away",
+      "sport": "nfl",
+      "stake": 35.0,
+      "taken_at": "2026-12-25T17:29:34.450420"
+    }
+  ],
   "system": "TDL Curated Picks"
 }
