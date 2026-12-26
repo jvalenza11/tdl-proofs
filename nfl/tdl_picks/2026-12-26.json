@@ -1,7 +1,27 @@
 {
   "game_date": "2026-12-26",
-  "generated_utc": "2026-12-26T21:09:17Z",
-  "num_picks": 0,
-  "picks": [],
+  "generated_utc": "2026-12-26T22:09:43Z",
+  "num_picks": 1,
+  "picks": [
+    {
+      "actual_line": -9.5,
+      "away_team": "CIN",
+      "bankroll_before": null,
+      "decimal_odds": 1.9,
+      "edge": -0.071816,
+      "game_date": "2026-12-26",
+      "home_team": "IND",
+      "implied_prob": 0.526316,
+      "market": "spread",
+      "model_prob": 0.4545,
+      "notes": "DK",
+      "pick_desc": "CIN -9.5",
+      "result": null,
+      "side": "away",
+      "sport": "nfl",
+      "stake": 35.0,
+      "taken_at": "2026-12-26T21:30:34.798370"
+    }
+  ],
   "system": "TDL Curated Picks"
 }
